@@ -1,6 +1,5 @@
 # n8n-nodes-unsiloed
 
-[![npm version](https://img.shields.io/npm/v/n8n-nodes-unsiloed.svg)](https://www.npmjs.com/package/n8n-nodes-unsiloed)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Official n8n community node for [Unsiloed AI](https://unsiloed.ai) - extract structured data from documents using AI.
